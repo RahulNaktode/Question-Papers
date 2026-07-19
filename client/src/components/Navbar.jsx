@@ -11,7 +11,7 @@ function Navbar() {
       <div className='flex items-center md:gap-12 gap-3'>
 
         <div className='text-white'>
-          <h1 className='md:font-bold md:text-xl text-sm leading-none press-start-2p-regular'>TGPQuestionPaper</h1>
+          <h1 className='md:font-bold md:text-2xl text-sm leading-none black-ops-one-regular'>TGPQuestionPaper</h1>
         </div>
 
         <div className='relative'>
@@ -64,7 +64,10 @@ function Navbar() {
           )}
         </div>
       </div>
+      <div className='flex gap-5'>
+        <Link to='/' className='flex items-center md:gap-2 gap-1 text-white font-medium focus:outline-none'>Home</Link>
       <Link to='/contact' className='flex items-center md:gap-2 gap-1 text-white font-medium focus:outline-none'>Contact</Link>
+      </div>
     </nav>
   )
 }

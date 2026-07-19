@@ -8,7 +8,7 @@ function Footer() {
       <div className="max-w-4xl mx-auto px-3 py-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-10 text-center md:text-left">
 
         <div>
-          <h2 className="text-xl press-start-2p-regular">
+          <h2 className="text-2xl black-ops-one-regular border-b pb-1">
             TGPQuestionPaper
           </h2>
 
@@ -22,10 +22,10 @@ function Footer() {
             Quick Links
           </h3>
 
-          <ul className="space-y-2 text-sm">
-            <li><Link to="/" className=" transition">Home</Link></li>
-            <li><Link to="/contact" className=" transition">Contact</Link></li>
-          </ul>
+          <div className="text-sm">
+            <Link to="/" className="mx-2 transition">Home</Link>
+            <Link to="/contact" className="mx-2 transition">Contact</Link>
+          </div>
         </div>
       </div>
 
